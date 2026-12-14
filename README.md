@@ -1,6 +1,6 @@
 # BytePath – B.Tech CS & IT Curriculum Navigator & Career Launchpad
 
-A comprehensive, production-ready single-page React application for B.Tech CS & IT students to track academic performance, predict CGPA, manage student workflows, and get personalized web development career guidance.
+A single-page React application for B.Tech CS & IT students to track academic performance, predict CGPA, manage student workflows, and get personalized web development career guidance.
 
 ---
 
@@ -97,3 +97,7 @@ src/
     └── CareerPanel.jsx        # Career guidance, roadmap, resources
 ```
 
+
+## Security and scope
+
+The local browser authentication adapter is for development only. Browser storage is not appropriate for real passwords or sensitive student records. Production deployment requires a verified authentication service, server-side authorization and secure persistence. The CGPA calculation assumes the curriculum and credit values bundled in the app; verify them against your institution's rules.
